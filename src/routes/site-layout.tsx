@@ -57,7 +57,7 @@ export default function SiteLayout() {
     <div className="site">
       <header className="site-header">
         <nav className="site-nav" aria-label="导航">
-          <Link to="/" className="site-brand">
+          <Link to="/" prefetch="intent" className="site-brand">
             顺眼顺手
           </Link>
           {section && (
@@ -65,7 +65,7 @@ export default function SiteLayout() {
               <span className="site-sep" aria-hidden>
                 /
               </span>
-              <Link to={section.to} className="site-section" onClick={handleSectionClick}>
+              <Link to={section.to} prefetch="intent" className="site-section" onClick={handleSectionClick}>
                 {section.title}
               </Link>
             </>

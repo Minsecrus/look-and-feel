@@ -49,11 +49,23 @@ export default function Home() {
               .filter((t) => t.part === part)
               .map((t) => (
                 <li key={t.slug}>
-                  {isWritten(t) ? <Link to={topicEntryPath(t)}>{t.title}</Link> : <span>{t.title}</span>}
+                  {isWritten(t) ? (
+                    <Link to={topicEntryPath(t)} prefetch="intent">
+                      {t.title}
+                    </Link>
+                  ) : (
+                    <span>{t.title}</span>
+                  )}
                 </li>
               ))}
             <li className="home-aside">
-              {part === "look" ? <span>设计系统</span> : <Link to="/references">参考资料</Link>}
+              {part === "look" ? (
+                <span>设计系统</span>
+              ) : (
+                <Link to="/references" prefetch="intent">
+                  参考资料
+                </Link>
+              )}
             </li>
           </ul>
         ))}

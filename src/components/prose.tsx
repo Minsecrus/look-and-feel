@@ -32,13 +32,13 @@ export function Article({
       {(prev || next) && (
         <nav className="prose-pager" aria-label="上下页">
           {prev && (
-            <Link to={prev.to} rel="prev">
+            <Link to={prev.to} rel="prev" prefetch="intent">
               <ArrowLeft className="prose-pager-icon" aria-hidden />
               <span>{pagerLabel(topic, prev)}</span>
             </Link>
           )}
           {next && (
-            <Link to={next.to} rel="next">
+            <Link to={next.to} rel="next" prefetch="intent">
               <span>{pagerLabel(topic, next)}</span>
               <ArrowRight className="prose-pager-icon" aria-hidden />
             </Link>

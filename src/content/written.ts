@@ -1,3 +1,4 @@
+import { writtenFiles } from "virtual:written-pages";
 import {
   type Topic,
   type TopicPage,
@@ -8,10 +9,8 @@ import {
   topics,
 } from "./topics";
 
-const pageModules = import.meta.glob("../topics/*/*.tsx");
-
 export const isPageWritten = (topic: Topic, page: TopicPage): boolean =>
-  `../${topicPageFile(topic, page)}` in pageModules;
+  writtenFiles.has(topicPageFile(topic, page));
 
 export const isWritten = (topic: Topic): boolean =>
   topicPages(topic).some((page) => isPageWritten(topic, page));

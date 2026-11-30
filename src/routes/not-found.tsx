@@ -10,7 +10,7 @@ export default function NotFound() {
     <div className="prose">
       <h1 className="prose-title">没找到这一页</h1>
       <p>
-        <Link to="/">回首页</Link>
+        <Link to="/" prefetch="intent">回首页</Link>
       </p>
     </div>
   );

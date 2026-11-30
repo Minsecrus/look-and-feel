@@ -15,7 +15,7 @@ export function TopicSidebar({ topic }: { topic: Topic }) {
             return (
               <li key={page.slug || "__index"} className="topic-sidebar-item">
                 {isPageWritten(topic, page) ? (
-                  <NavLink to={to} end className="topic-sidebar-link">
+                  <NavLink to={to} end prefetch="intent" className="topic-sidebar-link">
                     {page.title}
                   </NavLink>
                 ) : (
