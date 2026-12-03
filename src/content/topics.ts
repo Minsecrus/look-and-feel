@@ -21,6 +21,9 @@ export const topics: readonly Topic[] = [
     pages: [
       { slug: "", title: "第一个网站" },
       { slug: "real-and-fake", title: "真内容和假内容" },
+      { slug: "hierarchy", title: "内容的主次" },
+      { slug: "nature", title: "页面的性质" },
+      { slug: "real-data", title: "真实数据的压力" },
     ],
   },
   { part: "look", slug: "layout", title: "划分" },
